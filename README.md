@@ -13,6 +13,10 @@ A native **Windows PowerShell Endpoint Security & Event Log Auditing** tool buil
 
 ---
 
+## 📸 Live Execution Output
+
+![Windows Security & Event Auditor Output](assets/audit_demo.png)
+
 ## 🚀 How to Run Locally (Windows PowerShell)
 
 1. Open **Windows PowerShell** (no WSL or third-party software required).
